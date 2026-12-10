@@ -1,0 +1,4 @@
+# compiled engine (rebuilt automatically by server.py / Dockerfile)
+build/
+*.exe
+__pycache__/
